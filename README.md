@@ -7,16 +7,40 @@ Webflow sites to custom code, and now AI-powered web apps.
 
 ## Featured projects
 
+- **LeadFlow CRM — Small Business Lead Pipeline** — lead scoring
+  (pain/urgency/budget fit), drag-and-drop Kanban board, follow-up queue with
+  overdue alerts, weighted forecast, next-action coach, personalised message
+  templates and CSV export. Pure HTML/CSS/JS, no server.
+  [Live demo](https://salehin-shahed.github.io/leadflow-crm/) ·
+  [Repo](https://github.com/salehin-shahed/leadflow-crm)
+- **StockFlow — Small Shop Inventory & Point of Sale** — 18 products with
+  stock/margin tracking, reorder alerts, a working till with discount, tax,
+  profit-per-sale and printable receipts, 7-day sales chart and CSV export.
+  Pure HTML/CSS/JS, no server.
+  [Live demo](https://salehin-shahed.github.io/stockflow-pos/) ·
+  [Repo](https://github.com/salehin-shahed/stockflow-pos)
+- **TableTaste — Restaurant Menu & Table Booking** — searchable 24-dish menu
+  with dietary filters, pre-order tray with split-the-bill estimate, 14-day
+  table booking with availability, booking reference and WhatsApp-ready
+  confirmation. Pure HTML/CSS/JS, no server.
+  [Live demo](https://salehin-shahed.github.io/tabletaste-restaurant/) ·
+  [Repo](https://github.com/salehin-shahed/tabletaste-restaurant)
+- **QuoteBook — Instant Booking & Quote Calculator** — 4 trades, 12 bookable
+  services, live itemised quote with extras and recurring discounts, 14-day
+  availability calendar, instant booking reference and WhatsApp-ready
+  message. Pure HTML/CSS/JS, no server.
+  [Live demo](https://salehin-shahed.github.io/quotebook-booking/) ·
+  [Repo](https://github.com/salehin-shahed/quotebook-booking)
+- **HomeHunt — Atlanta Property Search & Mortgage Estimator** — live search
+  & filters over 24 sample homes, favourites, compare up to 3 side by side,
+  monthly payment estimator. Pure HTML/CSS/JS, no server.
+  [Live demo](https://salehin-shahed.github.io/homehunt-atlanta/) ·
+  [Repo](https://github.com/salehin-shahed/homehunt-atlanta)
 - **InvoiceForge — Free Invoice & Quotation Generator** — live A4 preview,
   line items, discount & tax, amount in words, 7 currencies, save in browser,
   print / save as PDF. Pure HTML/CSS/JS, no server.
   [Live demo](https://salehin-shahed.github.io/invoiceforge/) ·
   [Repo](https://github.com/salehin-shahed/invoiceforge)
-- **Aura X1 — Interactive 3D Product Showcase** — Three.js 3D hero, GSAP scroll
-  animations, live pricing calculator. Pure HTML/CSS/JS.
-  [Live demo](https://salehin-shahed.github.io/aura-x1-3d-showcase/) ·
-  [Repo](https://github.com/salehin-shahed/aura-x1-3d-showcase)
-
 *(New projects land here every day — the best ones stay pinned at the top.)*
 
 ## What I do
