@@ -7,6 +7,11 @@ Webflow sites to custom code, and now AI-powered web apps.
 
 ## Featured projects
 
+
+- **LoyaltyFlow — Customer Loyalty & Rewards** — points, tiers, rewards and member insights. Pure HTML/CSS/JS, no server. [Live demo](https://salehin-shahed.github.io/loyaltyflow-rewards/) · [Repo](https://github.com/salehin-shahed/loyaltyflow-rewards)
+- **AdFlow — Ad Budget, ROAS & Funnel Forecaster** — campaign planning and funnel forecasting. Pure HTML/CSS/JS, no server. [Live demo](https://salehin-shahed.github.io/adflow-ads/) · [Repo](https://github.com/salehin-shahed/adflow-ads)
+- **ContentFlow — Social Media Content Calendar & Caption Studio** — plan posts and draft captions. Pure HTML/CSS/JS, no server. [Live demo](https://salehin-shahed.github.io/contentflow-social/) · [Repo](https://github.com/salehin-shahed/contentflow-social)
+- **ReviewFlow — Google Review & Reputation Manager** — review requests, replies and reputation insights. Pure HTML/CSS/JS, no server. [Live demo](https://salehin-shahed.github.io/reviewflow-reputation/) · [Repo](https://github.com/salehin-shahed/reviewflow-reputation)
 - **LeadFlow CRM — Small Business Lead Pipeline** — lead scoring
   (pain/urgency/budget fit), drag-and-drop Kanban board, follow-up queue with
   overdue alerts, weighted forecast, next-action coach, personalised message
