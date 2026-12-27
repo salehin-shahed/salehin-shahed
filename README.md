@@ -7,6 +7,7 @@ Webflow sites to custom code, and now AI-powered web apps.
 
 ## Featured projects
 
+- **CarePlanFlow - Website Care Plan Client Portal** - plan status, health scores, care tasks, update requests and invoices. Pure HTML/CSS/JS, no server. [Live demo](https://salehin-shahed.github.io/careplanflow-portal/) - [Repo](https://github.com/salehin-shahed/careplanflow-portal)
 - **WaitlistFlow - Appointment Waitlist & No-Show Recovery** - duplicate-check waitlist recovery. Pure HTML/CSS/JS, no server. [Live demo](https://salehin-shahed.github.io/waitlistflow-recovery/) - [Repo](https://github.com/salehin-shahed/waitlistflow-recovery)
 - **LoyaltyFlow — Customer Loyalty & Rewards** — points, tiers, rewards and member insights. Pure HTML/CSS/JS, no server. [Live demo](https://salehin-shahed.github.io/loyaltyflow-rewards/) · [Repo](https://github.com/salehin-shahed/loyaltyflow-rewards)
 - **AdFlow — Ad Budget, ROAS & Funnel Forecaster** — campaign planning and funnel forecasting. Pure HTML/CSS/JS, no server. [Live demo](https://salehin-shahed.github.io/adflow-ads/) · [Repo](https://github.com/salehin-shahed/adflow-ads)
