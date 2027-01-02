@@ -68,3 +68,7 @@ LLM/RAG/AI agents → automation & CI/CD — one real project a day.
 - Upwork: [upwork.com/freelancers/~0120ed5e1becfae7dd](https://www.upwork.com/freelancers/~0120ed5e1becfae7dd)
 - LinkedIn: [linkedin.com/in/salehin-shahed](https://www.linkedin.com/in/salehin-shahed)
 - Website: [salehin-shahed.github.io](https://salehin-shahed.github.io/)
+## Latest projects
+
+- **CollectFlow — Collections Queue** — duplicate-account check, overdue balances and payment stages. Pure HTML/CSS/JS, no server. [Live demo](https://salehin-shahed.github.io/collectflow-collections-queue/) · [Repo](https://github.com/salehin-shahed/collectflow-collections-queue)
+- **OnboardFlow — Client Onboarding Queue** — duplicate-client check, plan value and setup stages. Pure HTML/CSS/JS, no server. [Live demo](https://salehin-shahed.github.io/onboardflow-onboarding-queue/) · [Repo](https://github.com/salehin-shahed/onboardflow-onboarding-queue)
